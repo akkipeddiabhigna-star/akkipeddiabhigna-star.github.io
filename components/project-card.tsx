@@ -22,7 +22,7 @@ export function ProjectCard({ project, index }: Props) {
 
       <div className="relative grid grid-cols-1 gap-5 sm:grid-cols-12 sm:items-center">
         <div className="flex items-center gap-4 sm:col-span-1">
-          <span className="font-display font-black-display text-3xl leading-none text-line-strong transition-colors duration-300 group-hover:text-green sm:text-4xl">
+          <span className="font-display font-condensed font-[850] text-3xl leading-none text-line-strong transition-colors duration-300 group-hover:text-green sm:text-4xl">
             {String(index + 1).padStart(2, "0")}
           </span>
         </div>
@@ -31,7 +31,7 @@ export function ProjectCard({ project, index }: Props) {
           <span className="inline-block rounded-full border border-line-strong px-2.5 py-1 font-mono text-[0.65rem] uppercase tracking-[0.14em] text-ink-soft">
             {project.category}
           </span>
-          <h3 className="font-display font-extrabold mt-3 text-2xl leading-[1.03] tracking-[-0.02em] text-ink transition-transform duration-300 group-hover:translate-x-1 sm:text-[2.15rem]">
+          <h3 className="font-display font-condensed font-[850] mt-3 text-3xl leading-none text-ink transition-transform duration-300 group-hover:translate-x-1 sm:text-[2.6rem]">
             {project.title}
           </h3>
           <p className="mt-2.5 max-w-xl text-[0.95rem] leading-relaxed text-muted">{project.summary}</p>

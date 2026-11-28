@@ -33,7 +33,7 @@ export async function generateMetadata({
       title: `${project.title} · ${profile.shortName}`,
       description,
       url: `/work/${project.slug}`,
-      images: [{ url: "/opengraph-image", width: 1200, height: 630 }],
+      images: [{ url: "/opengraph-image.png", width: 1200, height: 630 }],
     },
     twitter: {
       card: "summary_large_image",
@@ -57,7 +57,7 @@ function CaseBlock({
     <section className="grid gap-4 border-t border-line py-10 sm:grid-cols-12 sm:gap-8 sm:py-12">
       <div className="sm:col-span-4">
         <p className="font-mono text-xs uppercase tracking-[0.2em] text-green">{label}</p>
-        <h2 className="font-display mt-3 text-2xl font-extrabold leading-tight tracking-tight text-ink">
+        <h2 className="font-display font-condensed mt-3 text-3xl font-[850] leading-none text-ink">
           {title}
         </h2>
       </div>
@@ -97,7 +97,7 @@ export default async function CaseStudyPage({ params }: { params: Promise<Params
             </p>
           </Reveal>
           <Reveal delay={100}>
-            <h1 className="font-display font-black-display mt-4 max-w-4xl text-[length:var(--text-display)] leading-[0.98] text-ink">
+            <h1 className="font-display font-condensed font-[850] mt-4 max-w-4xl text-[length:var(--text-display)] leading-[0.98] text-ink">
               {project.title}
             </h1>
           </Reveal>

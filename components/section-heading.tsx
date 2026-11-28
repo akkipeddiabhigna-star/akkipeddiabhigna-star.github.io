@@ -18,7 +18,7 @@ export function SectionHeading({ index, eyebrow, title, intro, className = "" }:
         </p>
       </Reveal>
       <Reveal delay={60}>
-        <h2 className="font-display font-black-display mt-4 text-[length:var(--text-section)] leading-[0.96] text-ink">
+        <h2 className="font-display font-condensed mt-4 text-[length:var(--text-section)] font-[850] leading-[0.95] text-ink">
           {title}
         </h2>
       </Reveal>

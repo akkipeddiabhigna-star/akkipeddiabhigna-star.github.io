@@ -11,7 +11,7 @@ export default function NotFound() {
 
       <div className="mx-auto w-full max-w-6xl px-5 py-24 sm:px-8">
         <p className="font-mono text-sm uppercase tracking-[0.2em] text-green">Error 404</p>
-        <h1 className="font-display font-black-display mt-4 text-[length:var(--text-display)] leading-[0.96] text-ink">
+        <h1 className="font-display font-condensed font-[850] mt-4 text-[length:var(--text-display)] leading-[0.96] text-ink">
           This page didn&rsquo;t make the cut.
         </h1>
         <p className="mt-5 max-w-lg text-lg leading-relaxed text-muted">

@@ -25,7 +25,7 @@ export const profile = {
     "I care about the boring parts that make analysis trustworthy: clean pipelines, honest validation, and translating model output into a decision a stakeholder can defend.",
   ],
 
-  // Homepage sidebar CTA — personal, not "get in touch" corporate copy
+  // Contact CTA — personal, not "get in touch" corporate copy
   ctaCaption: "I enjoy going on coffee runs",
   ctaLabel: "Let's grab coffee",
 

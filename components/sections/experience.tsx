@@ -4,10 +4,9 @@ import { Reveal } from "@/components/reveal";
 
 export function Experience() {
   return (
-    <section id="experience" className="scroll-mt-24 border-t border-line bg-paper-2">
+    <section id="experience" className="scroll-mt-24 border-t border-line bg-paper-2 pb-8">
       <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-28">
         <SectionHeading
-          index="04"
           eyebrow="Experience"
           title="Six years of quant work before the M.S."
           intro="I came to data science from quantitative finance — forecasting, pipelines, and dashboards that senior stakeholders actually used to make calls."
