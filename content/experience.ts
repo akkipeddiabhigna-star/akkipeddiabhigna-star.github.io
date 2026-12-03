@@ -88,7 +88,7 @@ export const capabilities: Capability[] = [
     title: "Agentic AI & LLM pipelines",
     detail:
       "End-to-end LLM workflows with retrieval, tool servers, evaluation, and human-in-the-loop review gates.",
-    tools: ["Python", "FastMCP", "FastAPI", "RAG", "OpenAI", "DeepEval"],
+    tools: ["Python", "FastMCP", "FastAPI", "RAG", "LLM APIs", "DeepEval"],
   },
   {
     title: "Data engineering & pipelines",

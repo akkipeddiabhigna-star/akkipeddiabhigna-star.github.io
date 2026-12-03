@@ -21,7 +21,7 @@ export const profile = {
   // About — first person, specific, no filler
   about: [
     "I'm a data scientist finishing my M.S. in Business Analytics at UC San Diego, with six years before that as a financial and quantitative analyst at D. E. Shaw India.",
-    "My work sits where statistics meets the P&L: forecasting models, churn and uplift modeling, response and next-product targeting, and — most recently — agentic AI pipelines that compress analyst workflows from hours to seconds.",
+    "My work sits where statistics meets the P&L: forecasting models, churn and uplift modeling, response and next-product targeting, and — most recently — agentic AI pipelines that cut hours of analyst work down to minutes.",
     "I care about the boring parts that make analysis trustworthy: clean pipelines, honest validation, and translating model output into a decision a stakeholder can defend.",
   ],
 

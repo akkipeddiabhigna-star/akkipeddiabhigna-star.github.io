@@ -43,17 +43,17 @@ export type Project = {
 export const projects: Project[] = [
   {
     slug: "gymshark-ai-pipeline",
-    title: "An AI pipeline that vets influencers in seconds",
+    title: "An AI pipeline that vets influencers in a third of the time",
     tagline: "Agentic marketing pipeline · UC San Diego",
     category: "Agentic AI",
     featured: true,
     timeframe: "2025 · GenAI for Business",
     role: "AI / pipeline engineer",
-    tech: ["Python", "FastMCP", "FastAPI", "OpenAI", "RAG", "VADER", "DeepEval"],
+    tech: ["Python", "FastMCP", "FastAPI", "Llama 4 Scout", "RAG", "VADER", "DeepEval"],
     summary:
       "An end-to-end pipeline of six orchestrated LLM skills that discovers fitness creators, scores brand fit, checks audience safety, and drafts outreach — with human approval kept in the loop.",
     problem:
-      "Vetting a single influencer for a brand partnership took a marketer 45–90 minutes of manual research: pulling channel stats, reading comments for red flags, judging brand fit, and writing outreach. That cost doesn't scale when you're screening creators every month.",
+      "We estimated that vetting a single influencer for a brand partnership takes a coordinator 80–135 minutes of manual work (about 107 on average): pulling channel stats, reading comments for red flags, judging brand fit, and writing outreach. That cost doesn't scale when you're screening creators every month.",
     targetUser:
       "A brand partnership manager who needs a defensible shortlist quickly, but who must stay accountable for every creator the brand associates with.",
     roleDetail:
@@ -91,15 +91,15 @@ export const projects: Project[] = [
       "Retrieval instead of fine-tuning, so brand voice could be updated by editing documents rather than retraining.",
     ],
     result: [
-      "Collapsed a 45–90 minute manual vetting task into a few seconds of pipeline time.",
-      "Estimated to save roughly £1,850 per month in analyst effort while preserving human-in-the-loop approval.",
+      "Cut estimated time per creator from ~107 to ~33 minutes (60–65% faster). Discovery, scoring and CRM records run automatically; the remaining time is the human review that the design deliberately keeps.",
+      "Estimated ~£1,850 a month in labour savings, assuming 50 creators screened a month at £30/hour, before API costs.",
       "Six orchestrated skills covered by 50+ automated tests.",
     ],
     learned:
       "Agentic systems earn trust through structure, not cleverness. Splitting the work into small skills with explicit review gates made the output auditable — which matters far more to a stakeholder than shaving off the last second of latency.",
     metrics: [
-      { value: "45–90 min → sec", label: "vetting time per creator" },
-      { value: "£1,850/mo", label: "estimated effort saved" },
+      { value: "107 → 33 min", label: "est. time per creator" },
+      { value: "~£1,850/mo", label: "est. labour savings" },
       { value: "6 skills", label: "orchestrated, 50+ tests" },
     ],
   },
