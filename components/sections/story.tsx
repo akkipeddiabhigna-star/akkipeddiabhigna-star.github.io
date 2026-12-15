@@ -140,7 +140,7 @@ function Collage({ chapter }: { chapter: StoryChapter }) {
       </div>
       <div className="absolute bottom-[6%] right-[4%] w-[50%] rotate-[6deg] rounded-xl border border-white/10 bg-void-2 p-4 shadow-[0_30px_60px_-24px_rgba(0,0,0,0.95)]">
         <p className="font-mono text-[0.62rem] uppercase tracking-[0.14em] text-paper/50">Companies / week</p>
-        <p className="font-display font-condensed mt-1 text-5xl font-[850] text-paper">40+</p>
+        <p className="font-display font-condensed mt-1 text-5xl font-[850] text-paper">400+</p>
         <svg viewBox="0 0 120 24" className="mt-2 w-full">
           <path d="M0 18 L15 14 L30 16 L45 9 L60 12 L75 6 L90 8 L105 3 L120 5" fill="none" stroke="var(--color-mint)" strokeWidth="1.6" />
         </svg>

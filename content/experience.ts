@@ -24,25 +24,26 @@ export const experience: Role[] = [
   },
   {
     company: "D. E. Shaw India",
-    title: "Senior Financial Analyst — Quantitative Research & Forecasting",
+    title: "Senior Data Analyst — Quantitative Research & Forecasting",
     period: "Jul 2020 – Oct 2022",
     location: "Hyderabad, India",
     points: [
-      "Designed, built, and validated regression and time-series forecasting models in Python for global trade flows across Asia, LatAm, and EMEA, reaching 80% out-of-sample accuracy through backtesting and model validation.",
-      "Built scalable Python and SQL pipelines to ingest, clean, and transform SEC 13F holdings and market data, automating validation and cutting reporting cycle time by 40%.",
-      "Built Power BI dashboards tracking $10B+ in portfolio exposures, communicating model output to technical and non-technical stakeholders.",
-      "Engineered centralized financial datasets — 2,000+ securities and 25,000+ parameters across 30+ countries — improving data integrity for forecasting and risk analysis.",
+      "Developed Python regression and time-series models forecasting trade flows for 35+ countries across Asia, LatAm, and EMEA, testing 20+ drivers such as commodity prices via EDA and multivariate analysis to select the top 5; back-tested to ~80% out-of-sample accuracy, feeding FX forecasts for macro traders.",
+      "Built econometric models forecasting cross-border FX flows for Japan and Canada from domestic and foreign securities purchases, reaching 90% forecast accuracy.",
+      "Built a centralized SQL database tracking 37 AQR funds with automated validation across SEC filings, Bloomberg, and manager disclosures, cutting monthly reconciliation from 74 to 37 hours.",
+      "Consolidated and transformed 25,000+ macro variables spanning 20+ years of historical market data into structured analytical datasets using SQL, Python, and Bloomberg Terminal, enabling macro risk evaluation by traders.",
+      "Led a 3-member team to redesign associate training, halving onboarding from 8 to 4 weeks; mentored 4 new analysts on forecasting models.",
     ],
   },
   {
     company: "D. E. Shaw India",
-    title: "Analyst — Market Intelligence & Data Analytics",
+    title: "Data Analyst — Market Intelligence & Data Analytics",
     period: "Aug 2018 – Jul 2020",
     location: "Hyderabad, India",
     points: [
-      "Analyzed 10,000+ financial news articles with Python and Excel to extract sentiment signals and surface trends, risks, and competitive patterns.",
-      "Partnered with 5+ senior stakeholders to translate business questions into analytical frameworks and Power BI dashboards.",
-      "Wrote Python automation for data validation and reporting, eliminating 480+ hours of manual work annually.",
+      "Automated a news-monitoring workflow with keyword-based classification and sentiment tagging across 10,000+ articles, feeding daily Power BI insights and cutting manual effort 85% (40 to 6 hrs/month).",
+      "Selected and validated an AI market-intelligence platform (Signal AI) by defining coverage criteria and testing output accuracy, cutting daily newsletter production time 75% (3 hrs to 45 min).",
+      "Led a 5-member team building a competitive intelligence product (30 hedge funds, 11 dimensions) for the COO office and firm leadership.",
     ],
   },
   {
@@ -51,7 +52,8 @@ export const experience: Role[] = [
     period: "Apr 2016 – Jul 2018",
     location: "Hyderabad, India",
     points: [
-      "Ran structured analysis of 40+ companies weekly and built financial-statement models in Excel and Python for scenario-based evaluation.",
+      "Analyzed earnings, management successions, and SEC filings for 400+ companies weekly, identifying trading signals that supported 4 algorithmic trading models for the Quantitative Equities group.",
+      "Built financial statement models in Excel and Python from SEC filings for trend analysis and peer benchmarking, feeding multiple quantitative equity trading models.",
     ],
   },
 ];

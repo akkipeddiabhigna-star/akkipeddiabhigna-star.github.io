@@ -18,6 +18,6 @@ export const leadership: LeadershipRole[] = [
   {
     title: "Mentor to new associates",
     org: "D. E. Shaw India",
-    line: "Designed a structured onboarding program for new recruits, halving ramp-up time from 8 to 4 weeks, and mentored 12 associates through hands-on project support.",
+    line: "Designed a structured onboarding program for new recruits, halving ramp-up time from 8 to 4 weeks, and mentored 4 new analysts through hands-on project support.",
   },
 ];

@@ -30,7 +30,7 @@ export const profile = {
   ctaLabel: "Let's grab coffee",
 
   // Contact
-  email: "abhignaakki@outlook.com",
+  email: "abhignaakki14@gmail.com",
   phone: "(949) 449-5448",
   linkedin: "https://www.linkedin.com/in/abhignaakki",
   linkedinLabel: "linkedin.com/in/abhignaakki",
