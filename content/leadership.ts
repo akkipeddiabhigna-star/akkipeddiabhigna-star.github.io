@@ -13,7 +13,7 @@ export const leadership: LeadershipRole[] = [
   {
     title: "President",
     org: "Rady Data Analytics Club, UC San Diego",
-    line: "Lead the club's quarterly planning, from industry speaker events to the kickoff of the RAMP member program.",
+    line: "Lead the club's quarterly planning, from industry speaker events to the kickoff of the mentorship program.",
   },
   {
     title: "Mentor to new associates",
