@@ -27,6 +27,8 @@ export type Project = {
   tech: string[];
   /** 1–2 sentence summary shown on the project card. */
   summary: string;
+  /** Optional external links (live demo, code) shown on the case-study page. */
+  links?: { label: string; href: string }[];
   /** Optional image in /public, shown at the top of the case study. */
   image?: { src: string; alt: string };
 
@@ -50,6 +52,7 @@ export const projects: Project[] = [
     timeframe: "2025 · GenAI for Business",
     role: "AI / pipeline engineer",
     tech: ["Python", "FastMCP", "FastAPI", "Llama 4 Scout", "RAG", "VADER", "DeepEval"],
+    links: [{ label: "Live demo", href: "https://gymshark-influencer-pipeline.vercel.app" }],
     summary:
       "An end-to-end pipeline of six orchestrated LLM skills that discovers fitness creators, scores brand fit, checks audience safety, and drafts outreach — with human approval kept in the loop.",
     problem:

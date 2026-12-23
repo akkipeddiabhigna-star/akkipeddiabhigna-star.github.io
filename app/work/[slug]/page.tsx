@@ -121,6 +121,25 @@ export default async function CaseStudyPage({ params }: { params: Promise<Params
               </div>
             </dl>
           </Reveal>
+
+          {project.links && project.links.length > 0 && (
+            <Reveal delay={260}>
+              <div className="mt-8 flex flex-wrap gap-3">
+                {project.links.map((l) => (
+                  <a
+                    key={l.href}
+                    href={l.href}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="group inline-flex items-center gap-2 rounded-full bg-ink px-5 py-2.5 text-sm font-medium text-paper transition-colors hover:bg-green"
+                  >
+                    {l.label}
+                    <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+                  </a>
+                ))}
+              </div>
+            </Reveal>
+          )}
         </div>
       </header>
 
